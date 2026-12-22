@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-c3N3xf88cYhUSlHq8Op466wUmPyBYy38upynQYrsqm4='; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="refresh" content="0; url=/expressive-home/">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Expressive Home</title>
+  <link rel="canonical" href="https://diments.github.io/expressive-home/">
+  <style>
+    :root { --surface: #f7fbf1; --text: #191d17; --muted: #424940; --primary: #3b6939; --on-primary: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --surface: #10140f; --text: #e0e4db; --muted: #c2c9bd; --primary: #a1d39a; --on-primary: #0a390f; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 24px; display: grid; place-content: center; justify-items: center;
+      gap: 16px; text-align: center; background: var(--surface); color: var(--text);
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+    h1 { margin: 0; font-size: 32px; line-height: 1.2; }
+    p { margin: 0; color: var(--muted); }
+    a {
+      display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 24px;
+      background: var(--primary); color: var(--on-primary); font-weight: 600; text-decoration: none;
+    }
+    a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <h1>Expressive Home</h1>
+  <p>The dashboard has its own address. You are being taken there.</p>
+  <p lang="nl">Het dashboard heeft een eigen adres. Je gaat er vanzelf heen.</p>
+  <a href="/expressive-home/">Open Expressive Home</a>
+</body>
+</html>
